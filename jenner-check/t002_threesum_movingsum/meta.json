@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_threesum_movingsum",
+  "source_file": "utl-altair-slc-three-hour-moving-sum-of-pings-by-http-date-status-using-slc-r-python-excel.sas",
+  "source_blob_sha": "8117e3488eac30f9604dea86802a081b41752427",
+  "source_commit": "d6f57e8d912d737b0301914a10f565b1d7369644",
+  "tier": "real_data",
+  "notes": "The repo's headline result: the three-hour moving sum of PINGS within each (HTTP, DATE, STATUS) group, ordered by PRIMARYKEY. Upstream computes it with SQLite/R/Python window functions (SUM(pings) OVER ... ROWS BETWEEN 2 PRECEDING AND CURRENT ROW, emitted only when the window holds three rows). Here it is the same calculation as a Base SAS DATA step with BY-group LAG1/LAG2 and a first.status reset. Output reproduces the repo's documented WORKX.THREESUM table exactly (ROLL3 = .,.,20,26,35,... for the GETS/1st July/200 group). Data rows are the repo's verbatim cards4 block; same list-input substitution as t001."
+}

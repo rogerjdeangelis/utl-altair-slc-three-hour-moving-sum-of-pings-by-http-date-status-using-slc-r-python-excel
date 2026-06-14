@@ -1,0 +1,38 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: move
+Observations:  168
+Variables:     6
+
+Variables (in alphabetical order):
+
+  #  Variable    Type    Len  Format  Label
+---  ----------  ----  -----  ------  ----------
+  1  DATE        Char    200          DATE
+  2  HOUR         Num      8          HOUR
+  3  HTTP        Char    200          HTTP
+  4  PINGS        Num      8          PINGS
+  5  PRIMARYKEY   Num      8          PRIMARYKEY
+  6  STATUS       Num      8          STATUS
+
+-------------------------------------------------------------------------------
+
+                                                                                                                       MOVE first 6 rows                                                                                                                       
+
+  Obs  PRIMARYKEY  HTTP      DATE  STATUS  HOUR  PINGS
+    1           1  GETS  1st July     200     1      2
+    2           2  GETS  1st July     200     2      1
+    3           3  GETS  1st July     200     3     17
+    4           4  GETS  1st July     200     4      8
+    5           5  GETS  1st July     200     5     10
+    6           6  GETS  1st July     200     6     22
+
+... 94 more observations (showing 6 of 100)
+
+                                                                                                                       MOVE first 6 rows                                                                                                                       
+
+rows  dates
+----  -----
+ 168      3

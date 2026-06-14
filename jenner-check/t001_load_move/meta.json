@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_load_move",
+  "source_file": "utl-altair-slc-three-hour-moving-sum-of-pings-by-http-date-status-using-slc-r-python-excel.sas",
+  "source_blob_sha": "8117e3488eac30f9604dea86802a081b41752427",
+  "source_commit": "d6f57e8d912d737b0301914a10f565b1d7369644",
+  "tier": "real_data",
+  "notes": "Repo PREP step that loads the 168 ping observations. Upstream wrote to an ODBC SQLite libname (sqlite.move); retargeted to WORK.MOVE so it runs standalone. The list-input '&' modifier was moved ahead of its informat (date & $9.) to keep the same embedded-blank read while parsing; data rows are the repo's verbatim cards4 block. PROC CONTENTS confirms 168 obs / 6 vars, PROC PRINT matches the repo's first rows."
+}

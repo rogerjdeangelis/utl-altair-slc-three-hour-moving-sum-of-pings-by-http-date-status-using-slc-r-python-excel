@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-14T10:40:00Z",
+  "_captured_run_id": "r_019ec5bd160a78e38a33b48d4a6bba2e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 168 rows from DATALINES.",
+    "NOTE: DATA threesum",
+    "NOTE: Wrote threesum (100 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 12 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
